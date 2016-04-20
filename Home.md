@@ -12,6 +12,7 @@
            
             <h3>Josimar Cassanda</h3>
  <img class="img-circle img-responsive img-center" src="http://s16.postimg.org/enabdk9dd/josimar_cassandra.jpg" alt="">
+            <br/>
             <a ><b/>E-mail: josimarcassanda@ua.pt</a>
             <br/>
             <a ><b/>Num.Mec: 66109</a>
