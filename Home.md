@@ -58,7 +58,7 @@
 <h3> Gestão do desenvolvimento</h3>
 <table>
   <tr>
-    <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
+<a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
   </tr>
 </table>
 
