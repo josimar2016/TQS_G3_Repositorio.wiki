@@ -6,7 +6,6 @@
 </head>
 <body class="homepage">
 
-<!-- Team Members -->
     <div class="row">
 
         <div class="col-lg-12">
