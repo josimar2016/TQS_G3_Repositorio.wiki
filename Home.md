@@ -57,7 +57,7 @@
 <br/>
 
 
-## Gestão do desenvolvimento
+<h2> Gestão do desenvolvimento</h2>
 
 ## Requisitos da solução
 
