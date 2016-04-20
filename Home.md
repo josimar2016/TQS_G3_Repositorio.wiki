@@ -48,8 +48,6 @@
     </td>
   </tr>
 </table>
-h1. *Relatório*
-** "Relatório Final":https://docs.google.com/document/d/1L81u4EYijXcyw7asOGS59FI4yire58bsDAuaNCKczOQ/edit?usp=sharing
-
+[Manual de Qualidade](https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit#)
 </div>
 </html>
