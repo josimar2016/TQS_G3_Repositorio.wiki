@@ -56,5 +56,17 @@
 * <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
 <br/>
 
+
+## Gestão do desenvolvimento
+
+## Requisitos da solução
+
+## Arquitetura da solução
+
+## Manual de qualidade do projeto
+
+## Bookmarks do projeto
+
+## Servidor virtual:
 </div>
 </html>
