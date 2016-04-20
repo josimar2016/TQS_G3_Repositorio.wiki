@@ -58,7 +58,7 @@
 
 
 <h3> Gestão do desenvolvimento</h3>
-
+** "Distribuição (genérica) de papeis":https://drive.google.com/file/d/0Bw6ZFy5KoHz0WC1tTFRtekhzczg/view?usp=sharing
 <h3> Requisitos da solução</h3>
 
 <h3> Arquitetura da solução</h3>
@@ -67,6 +67,5 @@
 
 <h3> Bookmarks do projeto</h3>
 
-   Servidor virtual: <a href="https://192.168.160.165">192.168.160.165</a>
 </div>
 </html>
