@@ -1,4 +1,4 @@
 <ul class="list-inline">
   <li><a href="https://www.ua.pt/">Universidade de Aveiro</a></li>
   </ul>
-<p>&copy; Copyright © 2016 - Encontre Já - TQS </p>
+<p>&copy; Copyright 2016 - Encontre Já - TQS </p>
