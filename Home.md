@@ -76,12 +76,21 @@
     </td>
     <td>
     <h3>Tiago Coelho</h3>
+    <a ><b/>E-mail: tiago.coelho@ua.pt</a>
+            <br/>
+            <a ><b/>Num.Mec: 52029</a>
     </td> 
     <td>
     <h3>Tomé Marques</h3>
+    <a ><b/>E-mail: tomemarques@ua.pt</a>
+           <br/>
+           <a ><b/>Num.Mec: 51282</a>
     </td>
     <td>
     <h3>Diogo Arrais</h3>
+    <a ><b/>E-mail: digo.arrais@ua.pt</a>
+            <br/>
+            <a ><b/>Num.Mec: 67900</a>
     </td>
   </tr>
 </table>
