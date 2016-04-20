@@ -59,14 +59,14 @@
 
 <h3> Gestão do desenvolvimento</h3>
 
-## Requisitos da solução
+<h3> Requisitos da solução</h3>
 
-## Arquitetura da solução
+<h3> Arquitetura da solução</h3>
 
-## Manual de qualidade do projeto
+<h3> Manual de qualidade do projeto</h3>
 
-## Bookmarks do projeto
+<h3> Bookmarks do projeto</h3>
 
-## Servidor virtual:
+* Servidor virtual:
 </div>
 </html>
