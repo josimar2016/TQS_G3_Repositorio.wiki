@@ -70,10 +70,9 @@
   <tr>
     <td>
     <h3>Josimar Cassanda</h3>
+    <a ><b/>E-mail: josimarcassanda@ua.pt</a>
     <br/>
-            <a ><b/>E-mail: josimarcassanda@ua.pt</a>
-            <br/>
-            <a ><b/>Num.Mec: 66109</a>
+    <a ><b/>Num.Mec: 66109</a>
     </td>
     <td>
     <h3>Tiago Coelho</h3>
