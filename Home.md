@@ -7,12 +7,7 @@
 <body class="homepage">
 
 
-            <img class="img-circle img-responsive img-center" src="Imagens/josimar_cassandra.jpg" alt="">
-            <h3>Josimar Cassanda</h3>
-            <a ><b/>E-mail: josimarcassanda@ua.pt</a>
-            <br/>
-            <a ><b/>Num.Mec: 66109</a>
-            <li><a href="https://www.facebook.com/josimar.cassandra/">Facebook</a></li>
+
 <footer class="footer">
     <br><br><br>
 
