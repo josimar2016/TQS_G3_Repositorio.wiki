@@ -49,6 +49,8 @@
   </tr>
 </table>
 
-[Manual de Qualidade](https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing)
+[Manual de Qualidade]
+<a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Visit our HTML tutorial</a>
+Try it Yourself »
 </div>
 </html>
