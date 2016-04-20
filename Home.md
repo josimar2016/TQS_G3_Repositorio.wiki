@@ -16,8 +16,8 @@
             <a ><b/>E-mail: josimarcassanda@ua.pt</a>
             <br/>
             <a ><b/>Num.Mec: 66109</a>
-            <br/>
         </div>
+        <br/>
 
         <div class="border col-lg-3 text-center">
             <img class="img-circle img-responsive img-center" src="https://scontent-ams3-1.xx.fbcdn.net/hprofile-xpa1/v/t1.0-1/c0.13.160.160/p160x160/1239505_10202284997507230_1764211931_n.jpg?oh=6e3841758287e241f13b7e82bbb0119c&oe=57577E6F" alt="">
