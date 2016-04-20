@@ -49,12 +49,23 @@
         </div>
         <br/>
 
+
+
+<h2 class="page-header">Elementos do grupo</h2>
 <table style="width:100%">
   <tr>
-    <td>Jill</td>
-    <td>Smith</td> 
-    <td>50</td>
-    <td>50</td>
+    <td>
+    <h3>Josimar Cassanda</h3>
+    </td>
+    <td>
+    <h3>Tiago Coelho</h3>
+    </td> 
+    <td>
+    <h3>Tomé Marques</h3>
+    </td>
+    <td>
+    <h3>Diogo Arrais</h3>
+    </td>
   </tr>
   <tr>
     <td>Eve</td>
