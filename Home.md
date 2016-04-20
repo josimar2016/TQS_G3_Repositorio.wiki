@@ -53,13 +53,14 @@
 <br/>
 * <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos do produto</a>
 <br/>
-* <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
-<br/>
 
 
 <h3> Gestão do desenvolvimento</h3>
-** "Distribuição (genérica) de papeis":https://drive.google.com/file/d/0Bw6ZFy5KoHz0WC1tTFRtekhzczg/view?usp=sharing
-<h3> Requisitos da solução</h3>
+<table>
+  <tr>
+    * <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
+  </tr>
+</table>
 
 <h3> Arquitetura da solução</h3>
 
