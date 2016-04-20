@@ -9,8 +9,9 @@
             <h2 class="page-header">Elementos do grupo</h2>
         </div>
         <div class="border col-lg-3 text-center">
-            <img class="img-circle img-responsive img-center" src="http://s16.postimg.org/enabdk9dd/josimar_cassandra.jpg" alt="">
+           
             <h3>Josimar Cassanda</h3>
+ <img class="img-circle img-responsive img-center" src="http://s16.postimg.org/enabdk9dd/josimar_cassandra.jpg" alt="">
             <a ><b/>E-mail: josimarcassanda@ua.pt</a>
             <br/>
             <a ><b/>Num.Mec: 66109</a>
