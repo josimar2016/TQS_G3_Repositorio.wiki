@@ -8,7 +8,6 @@
 <div class="col-lg-12">
             <h2 class="page-header">Elementos do grupo</h2>
         </div>
-
         <div class="border col-lg-3 text-center">
             <img class="img-circle img-responsive img-center" src="" alt="">
             <h3>Josimar Cassanda</h3>
@@ -22,21 +21,21 @@
             <h3>Tiago Coelho</h3>
             <a ><b/>E-mail: tiago.coelho@ua.pt</a>
             <br/>
-            <a ><b/>Num.Mec: 67828</a>
+            <a ><b/>Num.Mec: 52029</a>
         </div>
         <div class="border col-lg-3 text-center">
             <img class="img-circle img-responsive img-center" src="" alt="">
-            <h3>Tiago Coelho</h3>
-            <a ><b/>E-mail: tiago.coelho@ua.pt</a>
+            <h3>Tomé Marques</h3>
+            <a ><b/>E-mail: tomemarques@ua.pt</a>
             <br/>
-            <a ><b/>Num.Mec: 67828</a>
+            <a ><b/>Num.Mec: 51282</a>
         </div>
         <div class="border col-lg-3 text-center">
             <img class="img-circle img-responsive img-center" src="" alt="">
-            <h3>Tiago Coelho</h3>
-            <a ><b/>E-mail: tiago.coelho@ua.pt</a>
+            <h3>Diogo Arrais</h3>
+            <a ><b/>E-mail: digo.arrais@ua.pt</a>
             <br/>
-            <a ><b/>Num.Mec: 67828</a>
+            <a ><b/>Num.Mec: 67900</a>
         </div>
 </div>
 </html>
