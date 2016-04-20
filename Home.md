@@ -48,6 +48,6 @@
     </td>
   </tr>
 </table>
-[Manual de Qualidade](https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit#)
+<link = "https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">
 </div>
 </html>
