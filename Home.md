@@ -49,6 +49,9 @@
   </tr>
 </table>
 
-1. <a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Manual de Qualidade</a>
+* <a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Manual de Qualidade</a>
+* <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos do produto</a>
+* <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
+
 </div>
 </html>
