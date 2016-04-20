@@ -33,6 +33,7 @@
         
            <h3>Tomé Marques</h3>
            <img class="img-circle img-responsive img-center" src="https://scontent-ams3-1.xx.fbcdn.net/hprofile-xpf1/v/t1.0-1/p160x160/1914882_1263751340318852_5476402577569845913_n.jpg?oh=9174f2889d41e3960024516fb5e4b147&oe=57B6538A" alt="">
+           <br/>
            <a ><b/>E-mail: tomemarques@ua.pt</a>
            <br/>
            <a ><b/>Num.Mec: 51282</a>
