@@ -20,7 +20,21 @@
         <div class="border col-lg-3 text-center">
             <img class="img-circle img-responsive img-center" src="" alt="">
             <h3>Tiago Coelho</h3>
-            <a ><b/>E-mail: @ua.pt</a>
+            <a ><b/>E-mail: tiago.coelho@ua.pt</a>
+            <br/>
+            <a ><b/>Num.Mec: 67828</a>
+        </div>
+        <div class="border col-lg-3 text-center">
+            <img class="img-circle img-responsive img-center" src="" alt="">
+            <h3>Tiago Coelho</h3>
+            <a ><b/>E-mail: tiago.coelho@ua.pt</a>
+            <br/>
+            <a ><b/>Num.Mec: 67828</a>
+        </div>
+        <div class="border col-lg-3 text-center">
+            <img class="img-circle img-responsive img-center" src="" alt="">
+            <h3>Tiago Coelho</h3>
+            <a ><b/>E-mail: tiago.coelho@ua.pt</a>
             <br/>
             <a ><b/>Num.Mec: 67828</a>
         </div>
