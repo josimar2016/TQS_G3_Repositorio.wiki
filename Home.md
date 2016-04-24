@@ -60,14 +60,68 @@
  <td>
  <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
  </td>
+ <td>
+ <a href="">Backlog e iterações</a>
+ </td>
+ <td>
+ <a href="">User stories</a>
+ </td>
+ <td>
+ <a href="">Fluxo de desenvolvimento e validação</a>
+ </td>
 </table>
 
 
+<h3> Requisitos da solução</h3>
+<table style="width:100%">
+ <td>
+ <a href="">Requisitos</a>
+ </td>
+ <td>
+ <a href="">Modelo de Domínio</a>
+ </td>
+</table>
+
 <h3> Arquitetura da solução</h3>
+<table style="width:100%">
+ <td>
+ <a href="">Integrações</a>
+ </td>
+ <td>
+ <a href="">Revisão / Análise estática de código</a>
+ </td>
+ <td>
+ <a href="">CI flow</a>
+ </td>
+</table>
+
 
 <h3> Manual de qualidade do projeto</h3>
+<table style="width:100%">
+ <td>
+ <a href="">Ambiente de desenvolvimento e de build</a>
+ </td>
+ <td>
+ <a href="">Repositório SCM</a>
+ </td>
+ <td>
+ <a href="">Orientações para os colaboradores</a>
+ </td>
+ <td>
+ <a href="">Gestão de problemas</a>
+ </td>
+</table>
+
 
 <h3> Bookmarks do projeto</h3>
-
+<table style="width:100%">
+<td>
+ ** Servidor virtual: 192.168.160.165
+ </td>
+</table>
+<td>
+ <a href="">Web Site</a>
+ </td>
+</table>
 </div>
 </html>
