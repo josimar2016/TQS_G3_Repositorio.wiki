@@ -116,9 +116,8 @@
 <h3> Bookmarks do projeto</h3>
 <table style="width:100%">
 <td>
- ** Servidor virtual: 192.168.160.165
+ <a>Servidor virtual: 192.168.160.165</a>
  </td>
-</table>
 <td>
  <a href="">Web Site</a>
  </td>
