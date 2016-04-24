@@ -49,7 +49,6 @@
   </tr>
 </table>
 
-* <a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Manual de Qualidade</a>
 <br/>
 * <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos do produto</a>
 <br/>
@@ -61,13 +60,13 @@
  <a href="https://docs.google.com/document/d/1NV_mcY_MU6c36v6AOoPxe5fSlUpNLyeLap0ujKK13SM/edit?usp=sharing">Distribuição (genérica) de papeis</a>
  </td>
  <td>
- <a href="">Backlog e iterações</a>
+ <a href="https://www.pivotaltracker.com/n/projects/1570221">Backlog e iterações</a>
  </td>
  <td>
- <a href="">User stories</a>
+ <a href="https://docs.google.com/document/d/1oxZO_MZaGIaUmCGfp5W5-U5_O9MVV4V0WyUQaoQqJhA/edit?usp=sharing">User stories</a>
  </td>
  <td>
- <a href="">Fluxo de desenvolvimento e validação</a>
+ <a href="https://docs.google.com/document/d/12llOddvDtWwFayGRnSTUUQs3I1plgTWCPp7KDDjaN2I/edit?usp=sharing">Fluxo de desenvolvimento e validação</a>
  </td>
 </table>
 
@@ -97,6 +96,8 @@
 
 
 <h3> Manual de qualidade do projeto</h3>
+<!--<a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Manual de Qualidade</a> -->
+
 <table style="width:100%">
  <td>
  <a href="">Ambiente de desenvolvimento e de build</a>
