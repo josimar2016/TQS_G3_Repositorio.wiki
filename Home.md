@@ -74,42 +74,41 @@
 <h3> Requisitos da solução</h3>
 <table style="width:100%">
  <td>
- <a href="">Requisitos</a>
+ <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos</a>
  </td>
  <td>
- <a href="">Modelo de Domínio</a>
+ <a href="https://docs.google.com/document/d/1dxYLZpwGTp8VB3V-u6FmQhtdftDOabWzP6q4wkgKTWE/edit?usp=sharing">Modelo de Domínio</a>
  </td>
 </table>
 
 <h3> Arquitetura da solução</h3>
 <table style="width:100%">
  <td>
- <a href="">Integrações</a>
+ <a href="https://docs.google.com/document/d/10IxI765p5H0S0IRC6ZvF0eAzxeNttlZX-Ih0GaO_BZI/edit?usp=sharing">Integrações</a>
  </td>
  <td>
- <a href="">Revisão / Análise estática de código</a>
+ <a href="https://docs.google.com/document/d/10hr_f8-ETtCQ8MS7RHfCt-Wd-zcnviAZVwmYuWN61bw/edit?usp=sharing>Revisão / Análise estática de código</a>
  </td>
  <td>
- <a href="">CI flow</a>
+ <a href="https://docs.google.com/document/d/1tpJP6imkmDDBWgvC376cqBp3oFNGczIuYE8WMyYMpLA/edit?usp=sharing">CI flow</a>
  </td>
 </table>
 
 
 <h3> Manual de qualidade do projeto</h3>
-<!--<a href="https://docs.google.com/document/d/19xu9_rSsn53Ci2ECIPIOpT9HiAK0NqMD8KHEiFuKvR0/edit?usp=sharing">Manual de Qualidade</a> -->
 
 <table style="width:100%">
  <td>
- <a href="">Ambiente de desenvolvimento e de build</a>
+ <a href="https://docs.google.com/document/d/12dTFz8srXFX9KOi2I1zmXAZkUG9uuX6sHV2GFRCmQiE/edit?usp=sharing">Ambiente de desenvolvimento e de build</a>
  </td>
  <td>
- <a href="">Repositório SCM</a>
+ <a href="https://github.com/josimar2016/TQS_G3_Repositorio.git">Repositório SCM</a>
  </td>
  <td>
- <a href="">Orientações para os colaboradores</a>
+ <a href="https://docs.google.com/document/d/1wCMaz9FWvni0mnnUG_w7cYJ8mGoGflQtxGc6ABrpAhc/edit?usp=sharing">Orientações para os colaboradores</a>
  </td>
  <td>
- <a href="">Gestão de problemas</a>
+ <a href="https://docs.google.com/document/d/1NYiuhQTJqLnbL8nsF1tWeoa1Fr_FyOYoMe0sW4_vbl4/edit?usp=sharing">Gestão de problemas</a>
  </td>
 </table>
 
