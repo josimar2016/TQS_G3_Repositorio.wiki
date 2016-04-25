@@ -5,7 +5,7 @@
     <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.2.0/css/bootstrap-theme.min.css">
 </head>
 <div class="row">
-<h2 class="page-header">Elementos do grupo</h2>
+<h2 class="page-header">Elementos da Equipa</h2>
 <table style="width:100%">
   <tr>
     <td>
