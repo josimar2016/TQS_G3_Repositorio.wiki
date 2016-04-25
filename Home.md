@@ -49,8 +49,6 @@
   </tr>
 </table>
 
-<br/>
-
 <h3> Gestão do desenvolvimento</h3>
 <table style="width:100%">
  <td>
