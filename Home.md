@@ -71,9 +71,7 @@
  <td>
  <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos</a>
  </td>
- <td>
- <a href="https://docs.google.com/document/d/1dxYLZpwGTp8VB3V-u6FmQhtdftDOabWzP6q4wkgKTWE/edit?usp=sharing">Modelo de Domínio</a>
- </td>
+
 </table>
 
 <h3> Arquitetura da solução</h3>
