@@ -50,9 +50,6 @@
 </table>
 
 <br/>
-* <a href="https://docs.google.com/document/d/1nasJ2uk1HtYFCAYfba65BMF-fvdz1J9K46l9KVaFf68/edit?usp=sharing">Requisitos do produto</a>
-<br/>
-
 
 <h3> Gestão do desenvolvimento</h3>
 <table style="width:100%">
